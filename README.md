@@ -5,6 +5,8 @@ stratégique complète des données d'expédition d'un groupe minier panafricain
 **AfriMines**, livré avec un dashboard interactif, un rapport PDF et une présentation
 PowerPoint destinée à la direction.
 
+**▶ [Voir le dashboard interactif en ligne](https://afriminespython.streamlit.app/)** — application Streamlit, 9 onglets d'analyse et filtres par site, minerai, canal de vente et période.
+
 > ⚠️ Toutes les données sont **synthétiques** (générées par `generate_mines_dataset.py`).
 > AfriMines est une entreprise fictive ; aucune donnée réelle n'est utilisée.
 
@@ -73,6 +75,8 @@ Le dashboard filtre par site, minerai, canal de vente et période, et couvre les
 d'analyse via des onglets dédiés.
 
 ## Déployer le dashboard sur Streamlit Community Cloud
+
+Le dashboard est déployé ici : https://afriminespython.streamlit.app/
 
 1. Pousser le dépôt sur GitHub (au minimum `app.py`, `analysis.py`, `requirements.txt`,
    `mines_afrique_dataset_senior.csv`).
