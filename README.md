@@ -42,7 +42,6 @@ et d'analyse business.
 | `Analyse_Mines_AfriMines.ipynb` | Notebook complet (audit → cleaning → 9 volets d'analyse) |
 | `app.py` | Dashboard interactif Streamlit |
 | `requirements.txt` | Dépendances pour lancer/déployer le dashboard |
-| `Python - Analyse Mines.docx` | Brief de projet (cahier des charges) |
 | `Resume_Executif_AfriMines.docx` | Résumé exécutif (5 pages) + annexe risque ESG/HSE |
 | `AfriMines_Rapport.pdf` | Rapport complet illustré (8 pages) |
 | `AfriMines_Presentation_Direction.pptx` | Présentation PowerPoint pour la direction (16 slides) |
