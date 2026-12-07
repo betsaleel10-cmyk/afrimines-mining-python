@@ -1,6 +1,8 @@
 # AfriMines — Analyse stratégique des opérations minières
 
-Projet portfolio de Data Analyst : audit, nettoyage, feature engineering et analyse
+> 🤖 **Réalisé avec l'IA.** Je ne suis pas développeur : le code Python de ce projet a été écrit avec un assistant IA (Claude), sous ma direction. Les questions métier, les choix d'analyse, la vérification des résultats et les recommandations sont les miens.
+
+Projet portfolio d'analyse de données : audit, nettoyage, feature engineering et analyse
 stratégique complète des données d'expédition d'un groupe minier panafricain fictif,
 **AfriMines**, livré avec un dashboard interactif, un rapport PDF et une présentation
 PowerPoint destinée à la direction.
